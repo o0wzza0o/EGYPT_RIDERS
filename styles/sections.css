@@ -1,0 +1,197 @@
+/* --- Header & Nav --- */
+.site-header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    padding: 20px 0;
+    background: linear-gradient(to bottom, rgba(8, 8, 8, 0.9), transparent);
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.logo span {
+    color: var(--color-accent-orange);
+}
+
+.lang-switch {
+    background: none;
+    border: 1px solid var(--color-text-secondary);
+    color: var(--color-text-primary);
+    padding: 5px 15px;
+    cursor: pointer;
+    font-family: var(--font-display);
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.lang-switch:hover {
+    border-color: var(--color-accent-orange);
+    color: var(--color-accent-orange);
+}
+
+/* --- Hero Section --- */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    background: radial-gradient(circle at center, rgba(0, 0, 0, 0.4), #080808),
+        url('../f8f17d76-1f1c-4e5f-8005-16c1e45d43a4-md.jpeg');
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    border-bottom: 2px solid var(--color-accent-orange);
+    box-shadow: 0 4px 20px -5px rgba(255, 85, 0, 0.4);
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(8, 8, 8, 0.3) 0%, #080808 100%);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 800px;
+    animation: fadeInUp 1s ease-out;
+}
+
+.hero-title {
+    font-size: clamp(3rem, 6vw, 5rem);
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+.hero-slogan {
+    font-size: 1.5rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 2rem;
+    font-weight: 300;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* --- Maps Section --- */
+.map-card {
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    group: hover;
+}
+
+.map-card-content {
+    background: linear-gradient(to top, #000, transparent);
+    width: 100%;
+    padding: 20px;
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+}
+
+.map-card:hover .map-card-content {
+    transform: translateY(0);
+}
+
+.map-title {
+    font-size: 1.5rem;
+    color: var(--color-accent-teal);
+}
+
+/* --- Rules Section --- */
+.rules-list {
+    counter-reset: rule-counter;
+}
+
+.rule-item {
+    background: rgba(255, 255, 255, 0.02);
+    margin-bottom: 10px;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--color-accent-orange);
+    transition: 0.3s;
+}
+
+.rule-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    box-shadow: 0 0 10px rgba(255, 85, 0, 0.2);
+}
+
+[dir="rtl"] .rule-item:hover {
+    /* No border flip needed for full border */
+
+}
+
+.rule-number {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--color-text-secondary);
+    margin-right: 20px;
+    opacity: 0.5;
+}
+
+[dir="rtl"] .rule-number {
+    margin-right: 0;
+    margin-left: 20px;
+}
+
+/* --- Server Info (Discord Channels) --- */
+.channel-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.channel {
+    display: flex;
+    align-items: center;
+    color: var(--color-text-secondary);
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+.channel::before {
+    content: '#';
+    color: var(--color-accent-teal);
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+[dir="rtl"] .channel::before {
+    margin-right: 0;
+    margin-left: 10px;
+}
+
+/* --- Footer --- */
+.site-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+}

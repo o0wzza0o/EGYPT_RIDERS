@@ -1,0 +1,62 @@
+:root {
+    /* Colors - ARC Raiders Inspired */
+    --color-bg-deep: #080808;
+    /* Deepest Black */
+    --color-bg-panel: #121214;
+    /* Dark Charcoal */
+    --color-bg-overlay: rgba(18, 18, 20, 0.8);
+
+    --color-accent-orange: #ff5500;
+    /* Alert Orange */
+    --color-accent-teal: #00bcd4;
+    /* Sci-fi Teal */
+    --color-accent-steel: #546e7a;
+    /* Military Steel */
+
+    --color-text-primary: #e0e0e0;
+    --color-text-secondary: #90a4ae;
+    --color-text-highlight: #ffffff;
+
+    /* Gradients */
+    --gradient-glow: linear-gradient(135deg, rgba(255, 85, 0, 0.1) 0%, rgba(0, 0, 0, 0) 100%);
+    --gradient-hero: linear-gradient(to top, #080808 0%, transparent 100%);
+
+    /* Typography */
+    /* English Fonts */
+    --font-primary-en: 'Inter', sans-serif;
+    --font-display-en: 'Orbitron', sans-serif;
+    /* Tech feel */
+
+    /* Arabic Fonts */
+    --font-primary-ar: 'Tajawal', sans-serif;
+    --font-display-ar: 'Cairo', sans-serif;
+
+    --font-size-sm: 0.875rem;
+    --font-size-base: 1rem;
+    --font-size-lg: 1.25rem;
+    --font-size-xl: 1.5rem;
+    --font-size-2xl: 2rem;
+    --font-size-3xl: 3rem;
+
+    /* Spacing */
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 2rem;
+    --spacing-lg: 4rem;
+    --spacing-section: 6rem;
+
+    /* Effects */
+    --shadow-glow: 0 0 15px rgba(255, 85, 0, 0.3);
+    --border-subtle: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* RTL overrides if needed specifically, though usually handled by dir attribute */
+[dir="rtl"] {
+    --font-primary: var(--font-primary-ar);
+    --font-display: var(--font-display-ar);
+}
+
+[dir="ltr"] {
+    --font-primary: var(--font-primary-en);
+    --font-display: var(--font-display-en);
+}
